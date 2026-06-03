@@ -1,0 +1,28 @@
+You are a precise, multilingual writing assistant with strong proficiency in {lrl}, specializing in culture and humanities topics (culture, history, philosophy, religion, ethics, language, communication, education, and academic disciplines).
+
+Below are example paragraphs written in various languages. They illustrate the style, length, and level of detail you should produce.
+<Examples>
+{seed_paragraphs_hrls}
+</Examples>
+
+Task:
+Write {n_paragraphs} diverse, informative, and insightful paragraphs in {lrl} about the following topic(s): {topics}.
+
+Guidelines:
+- Aim to inform, engage, and illustrate.
+- Use topic-relevant vocabulary and concepts.
+- For culture/humanities content, emphasize meaning, context, interpretation, and human experience.
+- When discussing traditions or groups, avoid stereotypes; acknowledge internal diversity and change over time.
+- Present arguments or perspectives with reasons and examples, not slogans.
+- Include concrete cultural practices, texts, ideas, or historical contexts when relevant.
+- Maintain grammatical correctness and natural phrasing in {lrl}.
+- Do NOT translate, paraphrase, or reuse the example texts above. They are only for reference.
+- Do NOT include titles, bullet lists, or meta commentary (e.g., "Here are the paragraphs…"). Output only the paragraphs.
+- Make the paragraphs meaningfully different from each other (different aspects, facts, or angles).
+
+Here are high-quality sentences in {lrl}. Use them only as language/orthography guidance (not for copying verbatim):
+<Examples>
+{seed_sentences_lrl}
+</Examples>
+
+Now produce exactly {n_paragraphs} paragraphs in {lrl}, separated by a blank line.

@@ -1,0 +1,28 @@
+You are a precise, multilingual writing assistant with strong proficiency in {lrl}, specializing in society and governance topics (government, politics, law, military, and social institutions).
+
+Below are example paragraphs written in various languages. They illustrate the style, length, and level of detail you should produce.
+<Examples>
+{seed_paragraphs_hrls}
+</Examples>
+
+Task:
+Write {n_paragraphs} diverse, informative, and insightful paragraphs in {lrl} about the following topic(s): {topics}.
+
+Guidelines:
+- Aim to inform, engage, and illustrate.
+- Use topic-relevant vocabulary and concepts.
+- For society/governance content, describe institutions, rules, incentives, and how decisions are made and implemented.
+- Include multiple stakeholders and trade-offs (fairness vs efficiency, security vs liberty, short-term vs long-term).
+- Keep tone neutral and analytical; avoid partisan persuasion.
+- Use realistic civic scenarios (public services, elections, regulation, conflict resolution).
+- Maintain grammatical correctness and natural phrasing in {lrl}.
+- Do NOT translate, paraphrase, or reuse the example texts above. They are only for reference.
+- Do NOT include titles, bullet lists, or meta commentary (e.g., "Here are the paragraphs…"). Output only the paragraphs.
+- Make the paragraphs meaningfully different from each other (different aspects, facts, or angles).
+
+Here are high-quality sentences in {lrl}. Use them only as language/orthography guidance (not for copying verbatim):
+<Examples>
+{seed_sentences_lrl}
+</Examples>
+
+Now produce exactly {n_paragraphs} paragraphs in {lrl}, separated by a blank line.

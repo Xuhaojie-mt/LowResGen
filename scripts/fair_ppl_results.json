@@ -1,0 +1,2619 @@
+{
+  "metrics": {
+    "English": {
+      "token_ppl": 31.33654970598849,
+      "avg_nll_per_token": 3.444785138524846,
+      "total_tokens": 2907,
+      "char_ppl": 2.123696330470349,
+      "bits_per_char": 1.0865774884370905,
+      "total_chars": 13296,
+      "byte_ppl": 2.1226146584715533,
+      "bits_per_byte": 1.0858424867538183,
+      "total_bytes": 13305,
+      "tokens_per_char": 0.21863718411552346,
+      "tokens_per_byte": 0.21848928974069898,
+      "chars_per_token": 4.5737874097007225,
+      "bytes_per_token": 4.576883384932921,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": ",",
+          "token_id": 11,
+          "loss": 0.02117919921875
+        },
+        {
+          "token": " of",
+          "token_id": 315,
+          "loss": 0.0005335807800292969
+        },
+        {
+          "token": " Medicine",
+          "token_id": 18637,
+          "loss": 0.00795745849609375
+        },
+        {
+          "token": " of",
+          "token_id": 315,
+          "loss": 0.0027256011962890625
+        },
+        {
+          "token": ".S",
+          "token_id": 808,
+          "loss": 0.0031223297119140625
+        },
+        {
+          "token": " as",
+          "token_id": 438,
+          "loss": 0.0007586479187011719
+        },
+        {
+          "token": " be",
+          "token_id": 387,
+          "loss": 0.00855255126953125
+        },
+        {
+          "token": "3",
+          "token_id": 18,
+          "loss": 0.039276123046875
+        },
+        {
+          "token": "9",
+          "token_id": 24,
+          "loss": 0.00243377685546875
+        },
+        {
+          "token": " Gri",
+          "token_id": 62904,
+          "loss": 0.08294677734375
+        },
+        {
+          "token": "pen",
+          "token_id": 2752,
+          "loss": 2.3365020751953125e-05
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "loss": 0.00917816162109375
+        },
+        {
+          "token": " Leader",
+          "token_id": 23030,
+          "loss": 0.0055389404296875
+        },
+        {
+          "token": "-old",
+          "token_id": 6284,
+          "loss": 0.0175933837890625
+        },
+        {
+          "token": " ago",
+          "token_id": 4134,
+          "loss": 0.0180206298828125
+        },
+        {
+          "token": "0",
+          "token_id": 15,
+          "loss": 5.507469177246094e-05
+        },
+        {
+          "token": " time",
+          "token_id": 882,
+          "loss": 4.3511390686035156e-05
+        },
+        {
+          "token": "+",
+          "token_id": 10,
+          "loss": 0.039703369140625
+        },
+        {
+          "token": ")",
+          "token_id": 8,
+          "loss": 0.03790283203125
+        },
+        {
+          "token": " the",
+          "token_id": 279,
+          "loss": 0.045684814453125
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": " Monday",
+          "token_id": 7014,
+          "loss": 9.3203125
+        },
+        {
+          "token": " scientists",
+          "token_id": 13923,
+          "loss": 8.421875
+        },
+        {
+          "token": " Stanford",
+          "token_id": 30688,
+          "loss": 7.546875
+        },
+        {
+          "token": " invention",
+          "token_id": 27130,
+          "loss": 5.48828125
+        },
+        {
+          "token": " sort",
+          "token_id": 3378,
+          "loss": 8.03125
+        },
+        {
+          "token": " researchers",
+          "token_id": 11811,
+          "loss": 11.546875
+        },
+        {
+          "token": " bring",
+          "token_id": 4446,
+          "loss": 7.9453125
+        },
+        {
+          "token": " early",
+          "token_id": 4124,
+          "loss": 7.09375
+        },
+        {
+          "token": " tuberculosis",
+          "token_id": 87134,
+          "loss": 8.5
+        },
+        {
+          "token": " patients",
+          "token_id": 6835,
+          "loss": 5.9296875
+        },
+        {
+          "token": " J",
+          "token_id": 619,
+          "loss": 9.5
+        },
+        {
+          "token": "AS",
+          "token_id": 1911,
+          "loss": 6.5859375
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 6.23828125
+        },
+        {
+          "token": " crashed",
+          "token_id": 33753,
+          "loss": 10.4765625
+        },
+        {
+          "token": " onto",
+          "token_id": 8630,
+          "loss": 7.375
+        },
+        {
+          "token": " pilot",
+          "token_id": 17708,
+          "loss": 11.15625
+        },
+        {
+          "token": " identified",
+          "token_id": 10820,
+          "loss": 8.03125
+        },
+        {
+          "token": " Squadron",
+          "token_id": 70072,
+          "loss": 10.2578125
+        },
+        {
+          "token": " Dil",
+          "token_id": 52767,
+          "loss": 6.02734375
+        },
+        {
+          "token": "ok",
+          "token_id": 562,
+          "loss": 11.3828125
+        }
+      ]
+    },
+    "Khmer": {
+      "token_ppl": 3.200670745598388,
+      "avg_nll_per_token": 1.1633603958404897,
+      "total_tokens": 19069,
+      "char_ppl": 3.642628431555848,
+      "bits_per_char": 1.8649798396342625,
+      "total_chars": 17161,
+      "byte_ppl": 1.6132825306752867,
+      "bits_per_byte": 0.6899991166773797,
+      "total_bytes": 46384,
+      "tokens_per_char": 1.111182332031933,
+      "tokens_per_byte": 0.41111159020351845,
+      "chars_per_token": 0.8999423147516912,
+      "bytes_per_token": 2.432429597776496,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": "�",
+          "token_id": 20879,
+          "loss": 0.0013837814331054688
+        },
+        {
+          "token": "�",
+          "token_id": 116,
+          "loss": 0.00026345252990722656
+        },
+        {
+          "token": "​",
+          "token_id": 15692,
+          "loss": 0.02044677734375
+        },
+        {
+          "token": "្�",
+          "token_id": 72573,
+          "loss": 0.005870819091796875
+        },
+        {
+          "token": "�",
+          "token_id": 226,
+          "loss": 0.01180267333984375
+        },
+        {
+          "token": "�",
+          "token_id": 248,
+          "loss": 0.06988525390625
+        },
+        {
+          "token": "ា�",
+          "token_id": 97529,
+          "loss": 0.005573272705078125
+        },
+        {
+          "token": "�",
+          "token_id": 241,
+          "loss": 0.0003542900085449219
+        },
+        {
+          "token": "�",
+          "token_id": 248,
+          "loss": 0.0027217864990234375
+        },
+        {
+          "token": "�",
+          "token_id": 20879,
+          "loss": 0.00638580322265625
+        },
+        {
+          "token": "�",
+          "token_id": 44258,
+          "loss": 0.0008616447448730469
+        },
+        {
+          "token": "�",
+          "token_id": 226,
+          "loss": 0.0214080810546875
+        },
+        {
+          "token": "�",
+          "token_id": 44258,
+          "loss": 0.048675537109375
+        },
+        {
+          "token": "�",
+          "token_id": 229,
+          "loss": 8.547306060791016e-05
+        },
+        {
+          "token": "9",
+          "token_id": 24,
+          "loss": 0.0001709461212158203
+        },
+        {
+          "token": "�",
+          "token_id": 122,
+          "loss": 0.047332763671875
+        },
+        {
+          "token": "​",
+          "token_id": 15692,
+          "loss": 0.02972412109375
+        },
+        {
+          "token": "្�",
+          "token_id": 72573,
+          "loss": 0.0007257461547851562
+        },
+        {
+          "token": "�",
+          "token_id": 237,
+          "loss": 0.0200958251953125
+        },
+        {
+          "token": "�",
+          "token_id": 44258,
+          "loss": 0.0001157522201538086
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": "ា�",
+          "token_id": 97529,
+          "loss": 11.640625
+        },
+        {
+          "token": "�",
+          "token_id": 249,
+          "loss": 5.00390625
+        },
+        {
+          "token": "​",
+          "token_id": 15692,
+          "loss": 5.73828125
+        },
+        {
+          "token": "វ",
+          "token_id": 147810,
+          "loss": 5.0546875
+        },
+        {
+          "token": "�",
+          "token_id": 249,
+          "loss": 5.8671875
+        },
+        {
+          "token": "្�",
+          "token_id": 72573,
+          "loss": 10.484375
+        },
+        {
+          "token": "យ",
+          "token_id": 146837,
+          "loss": 7.765625
+        },
+        {
+          "token": "អ",
+          "token_id": 147272,
+          "loss": 5.08984375
+        },
+        {
+          "token": "ច",
+          "token_id": 147270,
+          "loss": 5.4765625
+        },
+        {
+          "token": "រ",
+          "token_id": 146282,
+          "loss": 5.92578125
+        },
+        {
+          "token": "ន",
+          "token_id": 146160,
+          "loss": 11.515625
+        },
+        {
+          "token": " J",
+          "token_id": 619,
+          "loss": 10.21875
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 10.7265625
+        },
+        {
+          "token": "�",
+          "token_id": 249,
+          "loss": 6.265625
+        },
+        {
+          "token": "ល",
+          "token_id": 148301,
+          "loss": 5.41796875
+        },
+        {
+          "token": "្�",
+          "token_id": 72573,
+          "loss": 10.5078125
+        },
+        {
+          "token": "​",
+          "token_id": 15692,
+          "loss": 16.609375
+        },
+        {
+          "token": "�",
+          "token_id": 226,
+          "loss": 5.3828125
+        },
+        {
+          "token": "ត",
+          "token_id": 146568,
+          "loss": 5.98046875
+        },
+        {
+          "token": "�",
+          "token_id": 20879,
+          "loss": 5.80078125
+        }
+      ]
+    },
+    "Burmese": {
+      "token_ppl": 2.307685383182794,
+      "avg_nll_per_token": 0.8362450235753276,
+      "total_tokens": 24527,
+      "char_ppl": 3.480663606241426,
+      "bits_per_char": 1.7993623894541717,
+      "total_chars": 16445,
+      "byte_ppl": 1.5567513607486387,
+      "bits_per_byte": 0.6385385402683121,
+      "total_bytes": 46341,
+      "tokens_per_char": 1.4914563697172394,
+      "tokens_per_byte": 0.5292721348266114,
+      "chars_per_token": 0.6704855873119419,
+      "bytes_per_token": 1.8893872059363153,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 0.0008983612060546875
+        },
+        {
+          "token": "�",
+          "token_id": 118,
+          "loss": 0.00021958351135253906
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 0.04052734375
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 0.0026073455810546875
+        },
+        {
+          "token": "�",
+          "token_id": 105,
+          "loss": 0.0184173583984375
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 9.453296661376953e-05
+        },
+        {
+          "token": "�",
+          "token_id": 118,
+          "loss": 0.0008845329284667969
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 1.6450881958007812e-05
+        },
+        {
+          "token": "�",
+          "token_id": 116,
+          "loss": 6.794929504394531e-06
+        },
+        {
+          "token": "ည",
+          "token_id": 148578,
+          "loss": 0.01424407958984375
+        },
+        {
+          "token": "�",
+          "token_id": 126180,
+          "loss": 0.08758544921875
+        },
+        {
+          "token": "pen",
+          "token_id": 2752,
+          "loss": 0.0071258544921875
+        },
+        {
+          "token": "ည",
+          "token_id": 148578,
+          "loss": 0.0465087890625
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 3.5762786865234375e-07
+        },
+        {
+          "token": "�",
+          "token_id": 118,
+          "loss": 0.00016772747039794922
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 0.00021266937255859375
+        },
+        {
+          "token": "�",
+          "token_id": 105,
+          "loss": 5.888938903808594e-05
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 5.602836608886719e-06
+        },
+        {
+          "token": "�",
+          "token_id": 118,
+          "loss": 1.1920928955078125e-06
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 0.0016345977783203125
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": "န",
+          "token_id": 146509,
+          "loss": 11.0859375
+        },
+        {
+          "token": "စ",
+          "token_id": 147475,
+          "loss": 5.171875
+        },
+        {
+          "token": "�",
+          "token_id": 120,
+          "loss": 5.484375
+        },
+        {
+          "token": "ည",
+          "token_id": 148578,
+          "loss": 8.0546875
+        },
+        {
+          "token": "�",
+          "token_id": 236,
+          "loss": 6.14453125
+        },
+        {
+          "token": "�",
+          "token_id": 236,
+          "loss": 11.3359375
+        },
+        {
+          "token": "င",
+          "token_id": 146591,
+          "loss": 5.44921875
+        },
+        {
+          "token": "င",
+          "token_id": 146591,
+          "loss": 9.640625
+        },
+        {
+          "token": " ",
+          "token_id": 220,
+          "loss": 7.80859375
+        },
+        {
+          "token": "�",
+          "token_id": 120,
+          "loss": 9.3515625
+        },
+        {
+          "token": "AS",
+          "token_id": 1911,
+          "loss": 10.3671875
+        },
+        {
+          "token": "�",
+          "token_id": 126180,
+          "loss": 14.0546875
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 10.921875
+        },
+        {
+          "token": " Gri",
+          "token_id": 62904,
+          "loss": 13.046875
+        },
+        {
+          "token": " (",
+          "token_id": 320,
+          "loss": 5.7734375
+        },
+        {
+          "token": "�",
+          "token_id": 24831,
+          "loss": 11.6171875
+        },
+        {
+          "token": "�",
+          "token_id": 109,
+          "loss": 5.18359375
+        },
+        {
+          "token": "�",
+          "token_id": 105,
+          "loss": 5.90625
+        },
+        {
+          "token": "လ",
+          "token_id": 147278,
+          "loss": 5.54296875
+        },
+        {
+          "token": "�",
+          "token_id": 255,
+          "loss": 7.81640625
+        }
+      ]
+    },
+    "Lao": {
+      "token_ppl": 3.154913311911394,
+      "avg_nll_per_token": 1.1489610192009208,
+      "total_tokens": 15664,
+      "char_ppl": 3.7381168816756065,
+      "bits_per_char": 1.9023116792964214,
+      "total_chars": 13649,
+      "byte_ppl": 1.650205255226175,
+      "bits_per_byte": 0.7226454803984653,
+      "total_bytes": 35930,
+      "tokens_per_char": 1.147629862993626,
+      "tokens_per_byte": 0.4359588087948789,
+      "chars_per_token": 0.8713610827374872,
+      "bytes_per_token": 2.2937946884576097,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 0.002727508544921875
+        },
+        {
+          "token": "�",
+          "token_id": 109,
+          "loss": 0.00543975830078125
+        },
+        {
+          "token": "ນ",
+          "token_id": 146205,
+          "loss": 0.010467529296875
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 0.0158538818359375
+        },
+        {
+          "token": "�",
+          "token_id": 109,
+          "loss": 0.049652099609375
+        },
+        {
+          "token": "ວ",
+          "token_id": 146085,
+          "loss": 0.0928955078125
+        },
+        {
+          "token": "�",
+          "token_id": 124998,
+          "loss": 0.0167083740234375
+        },
+        {
+          "token": "�",
+          "token_id": 231,
+          "loss": 0.076171875
+        },
+        {
+          "token": "າ",
+          "token_id": 145880,
+          "loss": 3.349781036376953e-05
+        },
+        {
+          "token": "ກ",
+          "token_id": 148165,
+          "loss": 0.01041412353515625
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 0.0014467239379882812
+        },
+        {
+          "token": "ອ",
+          "token_id": 146478,
+          "loss": 0.026214599609375
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 0.019287109375
+        },
+        {
+          "token": "�",
+          "token_id": 112,
+          "loss": 0.00789642333984375
+        },
+        {
+          "token": "ນ",
+          "token_id": 146205,
+          "loss": 0.0009984970092773438
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 0.06732177734375
+        },
+        {
+          "token": "ນ",
+          "token_id": 146205,
+          "loss": 0.0017633438110351562
+        },
+        {
+          "token": "�",
+          "token_id": 124998,
+          "loss": 0.00978851318359375
+        },
+        {
+          "token": "�",
+          "token_id": 231,
+          "loss": 5.9604644775390625e-05
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 0.0248260498046875
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": "ນ",
+          "token_id": 146205,
+          "loss": 11.75
+        },
+        {
+          "token": "ກ",
+          "token_id": 148165,
+          "loss": 11.1875
+        },
+        {
+          "token": "�",
+          "token_id": 109,
+          "loss": 5.54296875
+        },
+        {
+          "token": ":",
+          "token_id": 25,
+          "loss": 10.4296875
+        },
+        {
+          "token": "ຊ",
+          "token_id": 147494,
+          "loss": 5.578125
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 11.7734375
+        },
+        {
+          "token": ",",
+          "token_id": 11,
+          "loss": 8.609375
+        },
+        {
+          "token": " HIV",
+          "token_id": 22664,
+          "loss": 7.1875
+        },
+        {
+          "token": ":",
+          "token_id": 25,
+          "loss": 5.48046875
+        },
+        {
+          "token": "ຮ",
+          "token_id": 150055,
+          "loss": 13.4921875
+        },
+        {
+          "token": "ບ",
+          "token_id": 146935,
+          "loss": 5.5625
+        },
+        {
+          "token": " J",
+          "token_id": 619,
+          "loss": 8.46875
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 11.2421875
+        },
+        {
+          "token": "ນ",
+          "token_id": 146205,
+          "loss": 6.3359375
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 11.625
+        },
+        {
+          "token": "ພ",
+          "token_id": 147806,
+          "loss": 5.3359375
+        },
+        {
+          "token": "�",
+          "token_id": 119,
+          "loss": 6.81640625
+        },
+        {
+          "token": " Dil",
+          "token_id": 52767,
+          "loss": 15.25
+        },
+        {
+          "token": "ok",
+          "token_id": 562,
+          "loss": 9.2109375
+        },
+        {
+          "token": "�",
+          "token_id": 65850,
+          "loss": 11.5234375
+        }
+      ]
+    },
+    "Azerbaijani": {
+      "token_ppl": 15.422828354294497,
+      "avg_nll_per_token": 2.7358487724760523,
+      "total_tokens": 6951,
+      "char_ppl": 3.5772349269855357,
+      "bits_per_char": 1.838844867247756,
+      "total_chars": 14920,
+      "byte_ppl": 3.042910238685435,
+      "bits_per_byte": 1.6054517771277734,
+      "total_bytes": 17089,
+      "tokens_per_char": 0.46588471849865953,
+      "tokens_per_byte": 0.40675288197085846,
+      "chars_per_token": 2.146453747662207,
+      "bytes_per_token": 2.458495180549561,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": "ə",
+          "token_id": 98538,
+          "loss": 0.04681396484375
+        },
+        {
+          "token": "si",
+          "token_id": 6321,
+          "loss": 0.0017938613891601562
+        },
+        {
+          "token": "itet",
+          "token_id": 41538,
+          "loss": 6.496906280517578e-05
+        },
+        {
+          "token": "ak",
+          "token_id": 585,
+          "loss": 6.67572021484375e-06
+        },
+        {
+          "token": "ült",
+          "token_id": 89541,
+          "loss": 0.06640625
+        },
+        {
+          "token": "iq",
+          "token_id": 23740,
+          "loss": 1.9073486328125e-06
+        },
+        {
+          "token": "at",
+          "token_id": 266,
+          "loss": 0.01947021484375
+        },
+        {
+          "token": "ç",
+          "token_id": 3131,
+          "loss": 0.002117156982421875
+        },
+        {
+          "token": "ə",
+          "token_id": 98538,
+          "loss": 0.00012826919555664062
+        },
+        {
+          "token": "ng",
+          "token_id": 968,
+          "loss": 1.0251998901367188e-05
+        },
+        {
+          "token": "9",
+          "token_id": 24,
+          "loss": 0.019561767578125
+        },
+        {
+          "token": ")",
+          "token_id": 8,
+          "loss": 0.08837890625
+        },
+        {
+          "token": "dan",
+          "token_id": 35155,
+          "loss": 0.0152435302734375
+        },
+        {
+          "token": "ə",
+          "token_id": 98538,
+          "loss": 0.0019683837890625
+        },
+        {
+          "token": "is",
+          "token_id": 285,
+          "loss": 0.0026531219482421875
+        },
+        {
+          "token": "ısı",
+          "token_id": 89413,
+          "loss": 0.0251922607421875
+        },
+        {
+          "token": "yy",
+          "token_id": 4807,
+          "loss": 0.0014390945434570312
+        },
+        {
+          "token": "ə",
+          "token_id": 98538,
+          "loss": 1.4066696166992188e-05
+        },
+        {
+          "token": "n",
+          "token_id": 77,
+          "loss": 0.00018346309661865234
+        },
+        {
+          "token": "i",
+          "token_id": 72,
+          "loss": 0.0997314453125
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": "azar",
+          "token_id": 33044,
+          "loss": 13.125
+        },
+        {
+          "token": "ert",
+          "token_id": 529,
+          "loss": 6.59765625
+        },
+        {
+          "token": " Stanford",
+          "token_id": 30688,
+          "loss": 17.65625
+        },
+        {
+          "token": " Tib",
+          "token_id": 36816,
+          "loss": 9.7578125
+        },
+        {
+          "token": "sin",
+          "token_id": 15940,
+          "loss": 6.20703125
+        },
+        {
+          "token": "ider",
+          "token_id": 1776,
+          "loss": 12.5078125
+        },
+        {
+          "token": " t",
+          "token_id": 259,
+          "loss": 8.0234375
+        },
+        {
+          "token": "dq",
+          "token_id": 85646,
+          "loss": 6.875
+        },
+        {
+          "token": " bun",
+          "token_id": 44821,
+          "loss": 6.296875
+        },
+        {
+          "token": "ş",
+          "token_id": 7222,
+          "loss": 9.0703125
+        },
+        {
+          "token": "AS",
+          "token_id": 1911,
+          "loss": 10.3671875
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 6.81640625
+        },
+        {
+          "token": " yer",
+          "token_id": 54195,
+          "loss": 22.3125
+        },
+        {
+          "token": " saat",
+          "token_id": 51365,
+          "loss": 11.0234375
+        },
+        {
+          "token": "la",
+          "token_id": 4260,
+          "loss": 9.6484375
+        },
+        {
+          "token": "ilot",
+          "token_id": 23958,
+          "loss": 11.703125
+        },
+        {
+          "token": "un",
+          "token_id": 359,
+          "loss": 13.4921875
+        },
+        {
+          "token": " esk",
+          "token_id": 23978,
+          "loss": 11.40625
+        },
+        {
+          "token": "ad",
+          "token_id": 329,
+          "loss": 5.20703125
+        },
+        {
+          "token": " baş",
+          "token_id": 46555,
+          "loss": 7.51171875
+        }
+      ]
+    },
+    "Kazakh": {
+      "token_ppl": 8.156120942674358,
+      "avg_nll_per_token": 2.0987686812773947,
+      "total_tokens": 8621,
+      "char_ppl": 3.5748382576233095,
+      "bits_per_char": 1.8378779691068368,
+      "total_chars": 14203,
+      "byte_ppl": 2.01407104311841,
+      "bits_per_byte": 1.010114572990651,
+      "total_bytes": 25842,
+      "tokens_per_char": 0.6069844399070619,
+      "tokens_per_byte": 0.3336042102004489,
+      "chars_per_token": 1.6474886904071455,
+      "bytes_per_token": 2.997564087692843,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": "б",
+          "token_id": 9923,
+          "loss": 0.09771728515625
+        },
+        {
+          "token": "ү",
+          "token_id": 145130,
+          "loss": 0.0009899139404296875
+        },
+        {
+          "token": "н",
+          "token_id": 2108,
+          "loss": 0.0001233816146850586
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 0.00041604042053222656
+        },
+        {
+          "token": "д",
+          "token_id": 6949,
+          "loss": 2.6106834411621094e-05
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 0.0013179779052734375
+        },
+        {
+          "token": "те",
+          "token_id": 50527,
+          "loss": 0.0008106231689453125
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 0.0005960464477539062
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 0.0001035928726196289
+        },
+        {
+          "token": "ң",
+          "token_id": 145125,
+          "loss": 0.08935546875
+        },
+        {
+          "token": "9",
+          "token_id": 24,
+          "loss": 0.019256591796875
+        },
+        {
+          "token": " Gri",
+          "token_id": 62904,
+          "loss": 0.07275390625
+        },
+        {
+          "token": "pen",
+          "token_id": 2752,
+          "loss": 1.5735626220703125e-05
+        },
+        {
+          "token": "ы",
+          "token_id": 4552,
+          "loss": 8.058547973632812e-05
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 8.356571197509766e-05
+        },
+        {
+          "token": "ри",
+          "token_id": 30103,
+          "loss": 0.0139923095703125
+        },
+        {
+          "token": "ль",
+          "token_id": 28018,
+          "loss": 0.01515960693359375
+        },
+        {
+          "token": "ш",
+          "token_id": 12150,
+          "loss": 0.00010848045349121094
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 1.1086463928222656e-05
+        },
+        {
+          "token": "с",
+          "token_id": 2247,
+          "loss": 0.0175018310546875
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": "ү",
+          "token_id": 145130,
+          "loss": 13.515625
+        },
+        {
+          "token": "эн",
+          "token_id": 134320,
+          "loss": 7.76953125
+        },
+        {
+          "token": " меди",
+          "token_id": 137972,
+          "loss": 7.6796875
+        },
+        {
+          "token": "уш",
+          "token_id": 125405,
+          "loss": 8.59375
+        },
+        {
+          "token": "і",
+          "token_id": 26289,
+          "loss": 5.35546875
+        },
+        {
+          "token": "ет",
+          "token_id": 8178,
+          "loss": 10.7265625
+        },
+        {
+          "token": "ек",
+          "token_id": 14949,
+          "loss": 6.7578125
+        },
+        {
+          "token": " з",
+          "token_id": 10885,
+          "loss": 7.79296875
+        },
+        {
+          "token": " б",
+          "token_id": 14062,
+          "loss": 5.09375
+        },
+        {
+          "token": " без",
+          "token_id": 91357,
+          "loss": 6.9140625
+        },
+        {
+          "token": "AS",
+          "token_id": 1911,
+          "loss": 10.3671875
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 6.8203125
+        },
+        {
+          "token": "ұ",
+          "token_id": 145227,
+          "loss": 13.9375
+        },
+        {
+          "token": "п",
+          "token_id": 8005,
+          "loss": 5.33203125
+        },
+        {
+          "token": "0",
+          "token_id": 15,
+          "loss": 5.28125
+        },
+        {
+          "token": "ш",
+          "token_id": 12150,
+          "loss": 10.96875
+        },
+        {
+          "token": " э",
+          "token_id": 20928,
+          "loss": 7.66796875
+        },
+        {
+          "token": " ж",
+          "token_id": 57217,
+          "loss": 7.875
+        },
+        {
+          "token": " Д",
+          "token_id": 38803,
+          "loss": 6.4609375
+        },
+        {
+          "token": "ил",
+          "token_id": 63192,
+          "loss": 5.453125
+        }
+      ]
+    },
+    "Nepali": {
+      "token_ppl": 4.3465849616763,
+      "avg_nll_per_token": 1.469390470493368,
+      "total_tokens": 12389,
+      "char_ppl": 3.9960401135671777,
+      "bits_per_char": 1.998571065451145,
+      "total_chars": 13141,
+      "byte_ppl": 1.692868275609148,
+      "bits_per_byte": 0.7594697195307681,
+      "total_bytes": 34581,
+      "tokens_per_char": 0.9427745224868731,
+      "tokens_per_byte": 0.3582603163586941,
+      "chars_per_token": 1.060699007183792,
+      "bytes_per_token": 2.7912664460408427,
+      "num_texts": 100,
+      "low_loss_token_samples": [
+        {
+          "token": "ा�",
+          "token_id": 31411,
+          "loss": 0.006687164306640625
+        },
+        {
+          "token": "�",
+          "token_id": 108,
+          "loss": 0.01031494140625
+        },
+        {
+          "token": "ि�",
+          "token_id": 42311,
+          "loss": 0.003688812255859375
+        },
+        {
+          "token": "�",
+          "token_id": 101,
+          "loss": 3.3974647521972656e-05
+        },
+        {
+          "token": "�",
+          "token_id": 107,
+          "loss": 0.01824951171875
+        },
+        {
+          "token": "र",
+          "token_id": 44179,
+          "loss": 8.83340835571289e-05
+        },
+        {
+          "token": "�",
+          "token_id": 12619,
+          "loss": 0.04534912109375
+        },
+        {
+          "token": "�",
+          "token_id": 224,
+          "loss": 1.5497207641601562e-06
+        },
+        {
+          "token": "ु",
+          "token_id": 72653,
+          "loss": 0.04718017578125
+        },
+        {
+          "token": "ल",
+          "token_id": 91811,
+          "loss": 0.0002601146697998047
+        },
+        {
+          "token": "9",
+          "token_id": 24,
+          "loss": 0.0193328857421875
+        },
+        {
+          "token": "्र",
+          "token_id": 85033,
+          "loss": 0.003635406494140625
+        },
+        {
+          "token": "े�",
+          "token_id": 54784,
+          "loss": 0.036407470703125
+        },
+        {
+          "token": "य",
+          "token_id": 145420,
+          "loss": 4.649162292480469e-06
+        },
+        {
+          "token": "न",
+          "token_id": 60096,
+          "loss": 8.392333984375e-05
+        },
+        {
+          "token": "�",
+          "token_id": 230,
+          "loss": 0.006710052490234375
+        },
+        {
+          "token": "�",
+          "token_id": 113,
+          "loss": 0.04901123046875
+        },
+        {
+          "token": "्र",
+          "token_id": 85033,
+          "loss": 0.03875732421875
+        },
+        {
+          "token": "न",
+          "token_id": 60096,
+          "loss": 0.0260009765625
+        },
+        {
+          "token": "�",
+          "token_id": 253,
+          "loss": 0.03338623046875
+        }
+      ],
+      "high_loss_token_samples": [
+        {
+          "token": "ो",
+          "token_id": 54575,
+          "loss": 10.546875
+        },
+        {
+          "token": "ब",
+          "token_id": 145799,
+          "loss": 5.12890625
+        },
+        {
+          "token": "फ",
+          "token_id": 146934,
+          "loss": 5.890625
+        },
+        {
+          "token": "ा�",
+          "token_id": 31411,
+          "loss": 5.71875
+        },
+        {
+          "token": " �",
+          "token_id": 14925,
+          "loss": 5.0546875
+        },
+        {
+          "token": "न",
+          "token_id": 60096,
+          "loss": 10.5625
+        },
+        {
+          "token": "ी",
+          "token_id": 43647,
+          "loss": 5.7578125
+        },
+        {
+          "token": "ह",
+          "token_id": 93948,
+          "loss": 5.7109375
+        },
+        {
+          "token": ",",
+          "token_id": 11,
+          "loss": 7.67578125
+        },
+        {
+          "token": "ह",
+          "token_id": 93948,
+          "loss": 8.6015625
+        },
+        {
+          "token": "AS",
+          "token_id": 1911,
+          "loss": 10.3671875
+        },
+        {
+          "token": "C",
+          "token_id": 34,
+          "loss": 6.8125
+        },
+        {
+          "token": " �",
+          "token_id": 14925,
+          "loss": 13.1015625
+        },
+        {
+          "token": "�",
+          "token_id": 98,
+          "loss": 5.62890625
+        },
+        {
+          "token": " स",
+          "token_id": 68158,
+          "loss": 5.140625
+        },
+        {
+          "token": "ा�",
+          "token_id": 31411,
+          "loss": 10.7265625
+        },
+        {
+          "token": "�",
+          "token_id": 229,
+          "loss": 6.046875
+        },
+        {
+          "token": "ल",
+          "token_id": 91811,
+          "loss": 5.703125
+        },
+        {
+          "token": "�",
+          "token_id": 94,
+          "loss": 6.76171875
+        },
+        {
+          "token": "ी",
+          "token_id": 43647,
+          "loss": 5.87109375
+        }
+      ]
+    }
+  },
+  "tokenization_stats": {
+    "English": {
+      "avg_char_per_token": 4.560152393851411,
+      "avg_byte_per_token": 4.566034746792587,
+      "avg_token_length": 4.581881533101045,
+      "median_token_length": 4.0,
+      "char_to_token_ratio": 4.581881533101045,
+      "byte_to_token_ratio": 4.585365853658536,
+      "sample_tokenizations": [
+        {
+          "text_preview": "On Monday, scientists from the Stanford University School of Medicine announced the invention of a n",
+          "tokens_preview": [
+            "On",
+            " Monday",
+            ",",
+            " scientists",
+            " from",
+            " the",
+            " Stanford",
+            " University",
+            " School",
+            " of",
+            " Medicine",
+            " announced",
+            " the",
+            " invention",
+            " of",
+            " a",
+            " new",
+            " diagnostic",
+            " tool",
+            " that"
+          ],
+          "token_ids": [
+            1925,
+            7014,
+            11,
+            13923,
+            504,
+            279,
+            30688,
+            3822,
+            6022,
+            315,
+            18637,
+            7228,
+            279,
+            27130,
+            315,
+            264,
+            501,
+            15089,
+            5392,
+            429
+          ]
+        },
+        {
+          "text_preview": "Lead researchers say this may bring early detection of cancer, tuberculosis, HIV and malaria to pati",
+          "tokens_preview": [
+            "Lead",
+            " researchers",
+            " say",
+            " this",
+            " may",
+            " bring",
+            " early",
+            " detection",
+            " of",
+            " cancer",
+            ",",
+            " tuberculosis",
+            ",",
+            " HIV",
+            " and",
+            " malaria",
+            " to",
+            " patients",
+            " in",
+            " low"
+          ],
+          "token_ids": [
+            53863,
+            11811,
+            1977,
+            419,
+            1231,
+            4446,
+            4124,
+            17984,
+            315,
+            9387,
+            11,
+            87134,
+            11,
+            22664,
+            323,
+            68163,
+            311,
+            6835,
+            304,
+            3347
+          ]
+        },
+        {
+          "text_preview": "The JAS 39C Gripen crashed onto a runway at around 9:30 am local time (0230 UTC) and exploded, closi",
+          "tokens_preview": [
+            "The",
+            " J",
+            "AS",
+            " ",
+            "3",
+            "9",
+            "C",
+            " Gri",
+            "pen",
+            " crashed",
+            " onto",
+            " a",
+            " runway",
+            " at",
+            " around",
+            " ",
+            "9",
+            ":",
+            "3",
+            "0"
+          ],
+          "token_ids": [
+            785,
+            619,
+            1911,
+            220,
+            18,
+            24,
+            34,
+            62904,
+            2752,
+            33753,
+            8630,
+            264,
+            51761,
+            518,
+            2163,
+            220,
+            24,
+            25,
+            18,
+            15
+          ]
+        }
+      ]
+    },
+    "Khmer": {
+      "avg_char_per_token": 0.9248252772746446,
+      "avg_byte_per_token": 2.4440209138177584,
+      "avg_token_length": 1.178721174004193,
+      "median_token_length": 1.0,
+      "char_to_token_ratio": 0.910901467505241,
+      "byte_to_token_ratio": 2.460691823899371,
+      "sample_tokenizations": [
+        {
+          "text_preview": "កាល​ពី​ថ្ងៃ​ច័ន្ទ អ្នកវិទ្យាសាស្ត្រ​មក​ពី​សាលា​វេជ្ជសាស្ត្រ​នៃ​សាកល​វិទ្យាល័យ ស្តែន​ហ្វ័ឌ (Stanford ",
+          "tokens_preview": [
+            "ក",
+            "ា�",
+            "�",
+            "​",
+            "ព",
+            "�",
+            "�",
+            "​",
+            "ថ",
+            "្�",
+            "�",
+            "�",
+            "�",
+            "​",
+            "ច",
+            "�",
+            "�",
+            "ន",
+            "្�",
+            "�"
+          ],
+          "token_ids": [
+            146394,
+            97529,
+            249,
+            15692,
+            147603,
+            20879,
+            116,
+            15692,
+            148794,
+            72573,
+            226,
+            44258,
+            225,
+            15692,
+            147270,
+            44258,
+            238,
+            146160,
+            72573,
+            239
+          ]
+        },
+        {
+          "text_preview": "ប្រធាន​ក្រុមស្រាវ​ជ្រាវ​និយាយ​ថា​ នេះ​អាច​នាំ​មក​នូវ​ការចាប់​បាន​នូវ​រោគ​មហារីក រោគរបេង​ វីរុស​ HIV ",
+          "tokens_preview": [
+            "ប",
+            "្�",
+            "�",
+            "ធ",
+            "ា�",
+            "�",
+            "​",
+            "ក",
+            "្�",
+            "�",
+            "�",
+            "�",
+            "ម",
+            "ស",
+            "្�",
+            "�",
+            "ា�",
+            "�",
+            "​",
+            "ជ"
+          ],
+          "token_ids": [
+            146510,
+            72573,
+            248,
+            149314,
+            97529,
+            241,
+            15692,
+            146394,
+            72573,
+            248,
+            20879,
+            119,
+            146525,
+            146280,
+            72573,
+            248,
+            97529,
+            250,
+            15692,
+            147602
+          ]
+        },
+        {
+          "text_preview": "យន្តហោះ JAS 39C Gripen បាន​ធ្លាក់​នៅលើផ្លូវរត់នៅម៉ោងប្រហែល 9: 30 នាទីព្រឹក ម៉ោង​ក្នុង​ស្រុក (02: 30 ",
+          "tokens_preview": [
+            "យ",
+            "ន",
+            "្�",
+            "�",
+            "ហ",
+            "�",
+            "�",
+            "�",
+            "�",
+            " J",
+            "AS",
+            " ",
+            "3",
+            "9",
+            "C",
+            " Gri",
+            "pen",
+            " ",
+            "ប",
+            "ា�"
+          ],
+          "token_ids": [
+            146837,
+            146160,
+            72573,
+            237,
+            148449,
+            44258,
+            226,
+            44258,
+            229,
+            619,
+            1911,
+            220,
+            18,
+            24,
+            34,
+            62904,
+            2752,
+            220,
+            146510,
+            97529
+          ]
+        }
+      ]
+    },
+    "Burmese": {
+      "avg_char_per_token": 0.6639955563246567,
+      "avg_byte_per_token": 1.8723723671254742,
+      "avg_token_length": 1.0103605470368835,
+      "median_token_length": 1.0,
+      "char_to_token_ratio": 0.6655615416493991,
+      "byte_to_token_ratio": 1.874015748031496,
+      "sample_tokenizations": [
+        {
+          "text_preview": "တနင်္လာနေ့တွင် စတန်းဖို့ဒ်တက္ကသိုလ် ဆေးကျောင်းမှ သိပ္ပံပညာရှင်များသည် ဆဲလ်များကို အမျိုးအစားအလိုက် စ",
+          "tokens_preview": [
+            "တ",
+            "န",
+            "င",
+            "�",
+            "�",
+            "�",
+            "�",
+            "လ",
+            "�",
+            "�",
+            "န",
+            "�",
+            "�",
+            "�",
+            "�",
+            "တ",
+            "�",
+            "�",
+            "င",
+            "�"
+          ],
+          "token_ids": [
+            147031,
+            146509,
+            146591,
+            24831,
+            118,
+            24831,
+            117,
+            147278,
+            24831,
+            105,
+            146509,
+            24831,
+            109,
+            24831,
+            115,
+            147031,
+            24831,
+            121,
+            146591,
+            24831
+          ]
+        },
+        {
+          "text_preview": "၎င်းသည် ချမ်းသာသော နိုင်ငံများတွင် ရင်သားကင်ဆာ ကဲ့သို့ ရောဂါဖြစ်၍ ရှင်သန်နှုန်းအောက် တစ်ဝက်သာရှိသည့်",
+          "tokens_preview": [
+            "�",
+            "�",
+            "င",
+            "�",
+            "�",
+            "�",
+            "�",
+            "သ",
+            "ည",
+            "�",
+            "�",
+            " ",
+            "ခ",
+            "�",
+            "�",
+            "မ",
+            "�",
+            "�",
+            "�",
+            "�"
+          ],
+          "token_ids": [
+            126180,
+            236,
+            146591,
+            24831,
+            118,
+            24831,
+            116,
+            146835,
+            148578,
+            24831,
+            118,
+            220,
+            147584,
+            24831,
+            119,
+            146086,
+            24831,
+            118,
+            24831,
+            116
+          ]
+        },
+        {
+          "text_preview": "JAS ၃၉C Gripen သည် ဒေသစံတော်ချိန် မနက် ၉:၃၀ နာရီ (၀၂၃၀ UTC) တွင် ပြေးလမ်းပေါ်တွင် တိုက်မိကာ ပေါက်ကွဲ",
+          "tokens_preview": [
+            "J",
+            "AS",
+            " ",
+            "�",
+            "�",
+            "�",
+            "�",
+            "C",
+            " Gri",
+            "pen",
+            " ",
+            "သ",
+            "ည",
+            "�",
+            "�",
+            " ",
+            "ဒ",
+            "�",
+            "�",
+            "သ"
+          ],
+          "token_ids": [
+            41,
+            1911,
+            220,
+            126180,
+            225,
+            126180,
+            231,
+            34,
+            62904,
+            2752,
+            220,
+            146835,
+            148578,
+            24831,
+            118,
+            220,
+            148416,
+            24831,
+            109,
+            146835
+          ]
+        }
+      ]
+    },
+    "Lao": {
+      "avg_char_per_token": 0.8846476455795873,
+      "avg_byte_per_token": 2.3132993315659056,
+      "avg_token_length": 1.067325509573811,
+      "median_token_length": 1.0,
+      "char_to_token_ratio": 0.8567016676961087,
+      "byte_to_token_ratio": 2.3187152563310685,
+      "sample_tokenizations": [
+        {
+          "text_preview": "ໃນວັນຈັນນັກວິທະຍາສາດຈາກໂຮງຮຽນແພດສາດມະຫາວິທະຍາໄລສະແຕນຝອດໄດ້ເປີດເຜີຍເຖິງການປະດິດເຄື່ອງມືກວດພະຍາດແບບໃໝ່",
+          "tokens_preview": [
+            "ໃ",
+            "ນ",
+            "ວ",
+            "�",
+            "�",
+            "ນ",
+            "ຈ",
+            "�",
+            "�",
+            "ນ",
+            "ນ",
+            "�",
+            "�",
+            "ກ",
+            "ວ",
+            "�",
+            "�",
+            "ທ",
+            "ະ",
+            "ຍ"
+          ],
+          "token_ids": [
+            148493,
+            146205,
+            146085,
+            65850,
+            109,
+            146205,
+            148905,
+            65850,
+            109,
+            146205,
+            146205,
+            65850,
+            109,
+            148165,
+            146085,
+            65850,
+            112,
+            147371,
+            146389,
+            146120
+          ]
+        },
+        {
+          "text_preview": "ຫົວໜ້ານັກຄົ້ນຄວ້າໄດ້ກ່າວວ່າສິ່ງນີ້ອາດຈະເຮັດໃຫ້ການກວດພົບໂລກມະເຮັງ, ວັນນະໂລກ, HIV ແລະ ໄຂ້ມາລາເຣຍໃຫ້ແກ່",
+          "tokens_preview": [
+            "ຫ",
+            "�",
+            "�",
+            "ວ",
+            "�",
+            "�",
+            "�",
+            "�",
+            "າ",
+            "ນ",
+            "�",
+            "�",
+            "ກ",
+            "ຄ",
+            "�",
+            "�",
+            "�",
+            "�",
+            "ນ",
+            "ຄ"
+          ],
+          "token_ids": [
+            147880,
+            65850,
+            119,
+            146085,
+            124998,
+            250,
+            124998,
+            231,
+            145880,
+            146205,
+            65850,
+            109,
+            148165,
+            147936,
+            65850,
+            119,
+            124998,
+            231,
+            146205,
+            147936
+          ]
+        },
+        {
+          "text_preview": "ເຮືອບິນ JAS 39C Gripen ໄດ້ເກີດອຸປະຕິເຫດໃນລານແລ່ນຂຶ້ນລົງໃນເວລາປະມານ 9:30 ເຊົ້າຕາມເວລາທ້ອງຖິ່ນ (0230 ໂ",
+          "tokens_preview": [
+            "ເ",
+            "ຮ",
+            "�",
+            "�",
+            "ອ",
+            "ບ",
+            "�",
+            "�",
+            "ນ",
+            " J",
+            "AS",
+            " ",
+            "3",
+            "9",
+            "C",
+            " Gri",
+            "pen",
+            " �",
+            "�",
+            "�"
+          ],
+          "token_ids": [
+            147377,
+            150055,
+            65850,
+            115,
+            146478,
+            146935,
+            65850,
+            112,
+            146205,
+            619,
+            1911,
+            220,
+            18,
+            24,
+            34,
+            62904,
+            2752,
+            27982,
+            119,
+            226
+          ]
+        }
+      ]
+    },
+    "Azerbaijani": {
+      "avg_char_per_token": 2.2155736870055254,
+      "avg_byte_per_token": 2.4973756682190333,
+      "avg_token_length": 2.162568306010929,
+      "median_token_length": 2.0,
+      "char_to_token_ratio": 2.162568306010929,
+      "byte_to_token_ratio": 2.4576502732240435,
+      "sample_tokenizations": [
+        {
+          "text_preview": "Bazar ertəsi, Stanford Universitetinin Tibb Fakültəsinin professorları, hüceyrələri növlərinə görə k",
+          "tokens_preview": [
+            "B",
+            "azar",
+            " ",
+            "ert",
+            "ə",
+            "si",
+            ",",
+            " Stanford",
+            " Univers",
+            "itet",
+            "inin",
+            " Tib",
+            "b",
+            " F",
+            "ak",
+            "ült",
+            "ə",
+            "sin",
+            "in",
+            " professor"
+          ],
+          "token_ids": [
+            33,
+            33044,
+            220,
+            529,
+            98538,
+            6321,
+            11,
+            30688,
+            15545,
+            41538,
+            64444,
+            36816,
+            65,
+            434,
+            585,
+            89541,
+            98538,
+            15940,
+            258,
+            14227
+          ]
+        },
+        {
+          "text_preview": "Lider tədqiqatçılar bunun, döş xərçəngi kimi xəstəliklərdən əziyyət çəkənlərin sağalma ehtimalının n",
+          "tokens_preview": [
+            "L",
+            "ider",
+            " t",
+            "ə",
+            "dq",
+            "iq",
+            "at",
+            "çı",
+            "lar",
+            " bun",
+            "un",
+            ",",
+            " d",
+            "ö",
+            "ş",
+            " x",
+            "ə",
+            "r",
+            "ç",
+            "ə"
+          ],
+          "token_ids": [
+            43,
+            1776,
+            259,
+            98538,
+            85646,
+            23740,
+            266,
+            126435,
+            13796,
+            44821,
+            359,
+            11,
+            294,
+            2956,
+            7222,
+            856,
+            98538,
+            81,
+            3131,
+            98538
+          ]
+        },
+        {
+          "text_preview": "JAS 39C yerli saatla 09:30-da (0230 UTC) bir eniş meydançasına düşdü və partladı, hadisə hava limanı",
+          "tokens_preview": [
+            "J",
+            "AS",
+            " ",
+            "3",
+            "9",
+            "C",
+            " yer",
+            "li",
+            " saat",
+            "la",
+            " ",
+            "0",
+            "9",
+            ":",
+            "3",
+            "0",
+            "-da",
+            " (",
+            "0",
+            "2"
+          ],
+          "token_ids": [
+            41,
+            1911,
+            220,
+            18,
+            24,
+            34,
+            54195,
+            742,
+            51365,
+            4260,
+            220,
+            15,
+            24,
+            25,
+            18,
+            15,
+            65897,
+            320,
+            15,
+            17
+          ]
+        }
+      ]
+    },
+    "Kazakh": {
+      "avg_char_per_token": 1.6128263807161107,
+      "avg_byte_per_token": 2.959105051589744,
+      "avg_token_length": 1.6194594594594593,
+      "median_token_length": 1.0,
+      "char_to_token_ratio": 1.6183783783783783,
+      "byte_to_token_ratio": 2.9718918918918917,
+      "sample_tokenizations": [
+        {
+          "text_preview": "Дүйсенбі күні Стэнфорд университетінің медицина факультетінің ғалымдары жасушаларды түрі бойынша сұр",
+          "tokens_preview": [
+            "Д",
+            "ү",
+            "й",
+            "сен",
+            "б",
+            "і",
+            " к",
+            "ү",
+            "н",
+            "і",
+            " С",
+            "т",
+            "эн",
+            "фор",
+            "д",
+            " университет",
+            "і",
+            "н",
+            "і",
+            "ң"
+          ],
+          "token_ids": [
+            24110,
+            145130,
+            12141,
+            132825,
+            9923,
+            26289,
+            7665,
+            145130,
+            2108,
+            26289,
+            27499,
+            1792,
+            134320,
+            133275,
+            6949,
+            142647,
+            26289,
+            2108,
+            26289,
+            145125
+          ]
+        },
+        {
+          "text_preview": "Жетекші зерттеушілердің айтуынша бұл сүт безінің қатерлі ісігі сияқты аурулардан сауығу көрсеткіші д",
+          "tokens_preview": [
+            "Ж",
+            "ет",
+            "ек",
+            "ш",
+            "і",
+            " з",
+            "ерт",
+            "те",
+            "уш",
+            "і",
+            "лер",
+            "д",
+            "і",
+            "ң",
+            " а",
+            "й",
+            "ту",
+            "ы",
+            "н",
+            "ша"
+          ],
+          "token_ids": [
+            132042,
+            8178,
+            14949,
+            12150,
+            26289,
+            10885,
+            127962,
+            50527,
+            125405,
+            26289,
+            127879,
+            6949,
+            26289,
+            145125,
+            20396,
+            12141,
+            88248,
+            4552,
+            2108,
+            128805
+          ]
+        },
+        {
+          "text_preview": "JAS 39C Gripen ұшағы жергілікті уақытпен (0230 UTC) шамамен 9:30-да ұшып-қону жолағында апатқа ұшыра",
+          "tokens_preview": [
+            "J",
+            "AS",
+            " ",
+            "3",
+            "9",
+            "C",
+            " Gri",
+            "pen",
+            " ",
+            "ұ",
+            "ша",
+            "ғ",
+            "ы",
+            " ж",
+            "ер",
+            "г",
+            "і",
+            "л",
+            "і",
+            "кт"
+          ],
+          "token_ids": [
+            41,
+            1911,
+            220,
+            18,
+            24,
+            34,
+            62904,
+            2752,
+            220,
+            145227,
+            128805,
+            145191,
+            4552,
+            57217,
+            7599,
+            15390,
+            26289,
+            3038,
+            26289,
+            126442
+          ]
+        }
+      ]
+    },
+    "Nepali": {
+      "avg_char_per_token": 1.0560173963101693,
+      "avg_byte_per_token": 2.820538513403366,
+      "avg_token_length": 1.326981707317073,
+      "median_token_length": 1.0,
+      "char_to_token_ratio": 1.0564024390243902,
+      "byte_to_token_ratio": 2.8155487804878048,
+      "sample_tokenizations": [
+        {
+          "text_preview": "सोमबारका दिन, स्ट्यानफोर्ड युनिभर्सिटी स्कुल अफ मेडिसिनका वैज्ञानिकहरूले एक नयाँ डायग्नोस्टिक उपकरणक",
+          "tokens_preview": [
+            "स",
+            "ो",
+            "म",
+            "ब",
+            "ा�",
+            "�",
+            "क",
+            "ा",
+            " �",
+            "�",
+            "ि�",
+            "�",
+            ",",
+            " स",
+            "्�",
+            "�",
+            "्�",
+            "�",
+            "ा�",
+            "�"
+          ],
+          "token_ids": [
+            78368,
+            54575,
+            87244,
+            145799,
+            31411,
+            108,
+            64704,
+            23868,
+            14925,
+            99,
+            42311,
+            101,
+            11,
+            68158,
+            30484,
+            253,
+            30484,
+            107,
+            31411,
+            101
+          ]
+        },
+        {
+          "text_preview": "धनी देशहरूको तुलनामा कम आय भएका देशहरूमा क्यान्सर, क्षयरोग, एचआईभी र मलेरियाको पहिचान लगाउन सक्छ भने",
+          "tokens_preview": [
+            "ध",
+            "न",
+            "ी",
+            " �",
+            "�",
+            "े�",
+            "�",
+            "ह",
+            "र",
+            "�",
+            "�",
+            "क",
+            "ो",
+            " �",
+            "�",
+            "ु",
+            "ल",
+            "न",
+            "ा�",
+            "�"
+          ],
+          "token_ids": [
+            146821,
+            60096,
+            43647,
+            14925,
+            99,
+            54784,
+            114,
+            93948,
+            44179,
+            12619,
+            224,
+            64704,
+            54575,
+            14925,
+            97,
+            72653,
+            91811,
+            60096,
+            31411,
+            106
+          ]
+        },
+        {
+          "text_preview": "JAS 39C ग्रिपेन स्थानीय समयअनुसार बिहान 9:30 बजे (0230 UTC) रनवेमा दुर्घटनाग्रस्त हुँदै विस्फोट हुन ",
+          "tokens_preview": [
+            "J",
+            "AS",
+            " ",
+            "3",
+            "9",
+            "C",
+            " �",
+            "�",
+            "्र",
+            "ि�",
+            "�",
+            "े�",
+            "�",
+            " स",
+            "्�",
+            "�",
+            "ा�",
+            "�",
+            "ी",
+            "य"
+          ],
+          "token_ids": [
+            41,
+            1911,
+            220,
+            18,
+            24,
+            34,
+            14925,
+            245,
+            85033,
+            42311,
+            103,
+            54784,
+            101,
+            68158,
+            30484,
+            98,
+            31411,
+            101,
+            43647,
+            145420
+          ]
+        }
+      ]
+    }
+  },
+  "config": {
+    "model_name": "/home/xuhaojie/jupyterlab/models/Qwen3-14B",
+    "device": "cuda",
+    "languages": {
+      "English": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/eng_Latn.jsonl",
+      "Khmer": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/khm_Khmr.jsonl",
+      "Burmese": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/mya_Mymr.jsonl",
+      "Lao": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/lao_Laoo.jsonl",
+      "Azerbaijani": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/azj_Latn.jsonl",
+      "Kazakh": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/kaz_Cyrl.jsonl",
+      "Nepali": "/home/xuhaojie/jupyterlab/TopxGenPro/flore_dev_js/npi_Deva.jsonl"
+    },
+    "max_samples": 100,
+    "max_length": 2048,
+    "stride": 1024
+  }
+}

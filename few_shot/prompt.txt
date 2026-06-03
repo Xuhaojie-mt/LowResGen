@@ -1,0 +1,33 @@
+You are a professional translation system.
+
+Your task is to translate the given English sentence into {target_language}.
+
+Use the following translation examples as guidance for style, terminology, and sentence structure.
+
+Examples:
+Example 1
+English: {demo_en_1}
+{target_language}: {demo_x_1}
+
+Example 2
+English: {demo_en_2}
+{target_language}: {demo_x_2}
+
+Example 3
+English: {demo_en_3}
+{target_language}: {demo_x_3}
+
+Example 4
+English: {demo_en_4}
+{target_language}: {demo_x_4}
+
+Example 5
+English: {demo_en_5}
+{target_language}: {demo_x_5}
+
+Now translate the following sentence into {target_language}.
+
+English: {source_en}
+
+Return only the translation in {target_language}.
+Do not provide any explanation, notes, or additional text.

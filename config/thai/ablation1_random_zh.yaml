@@ -1,0 +1,70 @@
+# 消融实验1 - 基线：随机采样策略
+
+experiment:
+  name: "ablation1_random_sampling"
+  description: "使用随机采样策略作为baseline"
+  tags: ["ablation", "paragraph_sampling", "baseline"]
+
+language:
+  name: "Thai"
+  code: "tha"
+
+seed_data:
+  categories_file: "/home/xuhaojie/jupyterlab/Dataset_1201/wikipedia-topics/data/categories.json"
+  sentences_file: "/home/xuhaojie/jupyterlab/Dataset_1201/flores-200/flores200_dataset/dev/tha_Thai.dev"
+  
+  paragraph_pool:
+    sampling_strategy: "random"
+    
+    language_paths:
+      tha: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_zh.jsonl"
+    
+    random_config:
+      file_paths:
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_zh.jsonl"
+      file_weights:
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_zh.jsonl": 1
+
+prompt:
+  strategy: "unified"
+  unified_config:
+    template_file: "prompts/default.txt"
+
+generation:
+  n_iterations: 600
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 1
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 2048
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/tha/ablation1_random_zh"
+  success_file: "tha_success.jsonl"
+  failure_file: "tha_failure.jsonl"
+  success_sentences_file: "tha_success.sentences.jsonl"
+  gpt_eval_file: "tha_success.sentences.gpt_eval.jsonl"
+  gpt_eval_summary_file: "tha_success.sentences.gpt_eval.summary.json"
+  log_file: "tha_generation.log"
+  experiment_summary_file: "tha_experiment_summary.json"
+
+eval:
+  method: "gpt"
+  sampling:
+    n_samples: 200
+    random_seed: 42
+  llm:
+    model: "gpt-4o"
+    api_base: "https://api.chatanywhere.tech/v1"
+    api_key_env: "sk-1X5PhJ9xpg0gTrhL4935BbA4F7954b75A906F204Ff839e84"
+    temperature: 0.0
+    max_tokens: 512

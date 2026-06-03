@@ -1,0 +1,54 @@
+# 老挝语数据生成配置
+
+language:
+  name: "Lao"
+  code: "lao"
+
+seed_data:
+  categories_file: "wikipedia-topics/data/categories.json"
+  sentences_file: "flores-200/flores200_dataset/dev/lao_Laoo.dev"
+  
+  paragraph_pool:
+    language_paths:
+      tha: "/data/seed_corpus/th/seed_tha.jsonl"
+      vie: "/data/seed_corpus/vi/seed_vie.jsonl"
+      khm: "/data/seed_corpus/km/seed_khm.jsonl"
+      mya: "/data/seed_corpus/my/seed_mya.jsonl"
+    
+    layers:
+      core: ["tha"]              # 泰语，语言相似度高
+      support: ["vie", "khm"]    # 越南语、高棉语，地理相近
+      supplement: ["mya"]        # 缅甸语，保证多样性
+    
+    sampling_ratio:
+      core: 0.60
+      support: 0.30
+      supplement: 0.10
+    
+    layer_weights:
+      support_lang_weights:
+        vie: 0.6
+        khm: 0.4
+
+generation:
+  n_iterations: 1200
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 2
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 2048
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/lao"
+  success_file: "lao_success.jsonl"
+  failure_file: "lao_failure.jsonl"
+  log_file: "lao_generation.log"

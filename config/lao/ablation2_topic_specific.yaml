@@ -1,0 +1,128 @@
+# 消融实验2 - 实验组：Topic-specific prompt策略
+
+experiment:
+  name: "ablation2_topic_specific_prompts"
+  description: "使用针对不同topic定制的prompt模板"
+  tags: ["ablation", "prompt_strategy", "experimental"]
+
+language:
+  name: "Lao"
+  code: "lao"
+
+seed_data:
+  categories_file: "/home/xuhaojie/jupyterlab/Dataset_1201/wikipedia-topics/data/categories.json"
+  sentences_file: "/home/xuhaojie/jupyterlab/Dataset_1201/flores-200/flores200_dataset/dev/lao_Laoo.dev"
+ 
+  paragraph_pool:
+    sampling_strategy: "layered"
+    
+    language_paths:
+      tha: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tha.jsonl"
+      vie: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_vie.jsonl"
+      en: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl"
+      mya: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_mya.jsonl"
+    
+    layered_config:
+      layers:
+        core: ["tha"]
+        support: ["vie", "mya"]
+        supplement: ["en"]
+      
+      sampling_ratio:
+        core: 0.60
+        support: 0.30
+        supplement: 0.10
+      
+      layer_weights:
+        support_lang_weights:
+          vie: 0.6
+          mya: 0.4
+
+prompt:
+  strategy: "topic_specific"
+  topic_specific_config:
+    # topic到模板文件的映射（按9大类）
+    topic_template_mapping:
+      "Academic_disciplines": "prompts/culture_hum.txt"
+      "Business": "prompts/business_econ.txt"
+      "Communication": "prompts/culture_hum.txt"
+      "Concepts": "prompts/abstract_meta.txt"
+      "Culture": "prompts/culture_hum.txt"
+      "Economy": "prompts/business_econ.txt"
+      "Education": "prompts/culture_hum.txt"
+      "Energy": "prompts/stem.txt"
+      "Engineering": "prompts/stem.txt"
+      "Entertainment": "prompts/media_ent_sports.txt"
+      "Entities": "prompts/abstract_meta.txt"
+      "Ethics": "prompts/culture_hum.txt"
+      "Food_and_drink": "prompts/life_health.txt"
+      "Geography": "prompts/nature_geo.txt"
+      "Government": "prompts/soc_gov.txt"
+      "Health": "prompts/life_health.txt"
+      "History": "prompts/culture_hum.txt"
+      "Human_behavior": "prompts/life_health.txt"
+      "Humanities": "prompts/culture_hum.txt"
+      "Information": "prompts/digital_info.txt"
+      "Internet": "prompts/digital_info.txt"
+      "Knowledge": "prompts/digital_info.txt"
+      "Language": "prompts/culture_hum.txt"
+      "Law": "prompts/soc_gov.txt"
+      "Life": "prompts/life_health.txt"
+      "Lists": "prompts/abstract_meta.txt"
+      "Mass_media": "prompts/media_ent_sports.txt"
+      "Mathematics": "prompts/stem.txt"
+      "Military": "prompts/soc_gov.txt"
+      "Nature": "prompts/nature_geo.txt"
+      "People": "prompts/life_health.txt"
+      "Philosophy": "prompts/culture_hum.txt"
+      "Politics": "prompts/soc_gov.txt"
+      "Religion": "prompts/culture_hum.txt"
+      "Science": "prompts/stem.txt"
+      "Society": "prompts/soc_gov.txt"
+      "Sports": "prompts/media_ent_sports.txt"
+      "Technology": "prompts/stem.txt"
+      "Time": "prompts/abstract_meta.txt"
+      "Universe": "prompts/stem.txt"
+
+    # 默认模板
+    default_template_file: "prompts/default.txt"
+
+
+generation:
+  n_iterations: 1200
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 2
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 2048
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/ablation2_topic_specific"
+  success_file: "lao_success.jsonl"
+  failure_file: "lao_failure.jsonl"
+  success_sentences_file: "lao_success.sentences.jsonl"
+  gpt_eval_file: "lao_success.sentences.gpt_eval.jsonl"
+  gpt_eval_summary_file: "lao_success.sentences.gpt_eval.summary.json"
+  log_file: "lao_generation.log"
+  experiment_summary_file: "experiment_summary.json"
+
+eval:
+  method: "gpt"
+  sampling:
+    n_samples: 200
+    random_seed: 42
+  llm:
+    model: "gpt-5"
+    api_base: "https://api.chatanywhere.tech/v1"
+    api_key_env: ""
+    temperature: 0.0
+    max_tokens: 512

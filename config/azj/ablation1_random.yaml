@@ -1,0 +1,98 @@
+# 消融实验1 - 基线：随机采样策略
+
+experiment:
+  name: "ablation1_random_sampling"
+  description: "使用随机采样策略作为baseline"
+  tags: ["ablation", "paragraph_sampling", "baseline"]
+
+language:
+  name: "Azerbaijani"
+  code: "azj"
+
+seed_data:
+  categories_file: "/home/xuhaojie/jupyterlab/Dataset_1201/wikipedia-topics/data/categories.json"
+  sentences_file: "/home/xuhaojie/jupyterlab/Dataset_1201/flores-200/flores200_dataset/dev/azj_Latn.dev"
+  
+  paragraph_pool:
+    sampling_strategy: "random"
+    
+    language_paths:
+      ar: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ar.jsonl"
+      de: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_de.jsonl"
+      el: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_el.jsonl"
+      en: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl"
+      es: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_es.jsonl"
+      hi: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_hi.jsonl"
+      ro: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ro.jsonl"
+      ru: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ru.jsonl"
+      tha: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tha.jsonl"
+      vie: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_vie.jsonl"
+    
+    random_config:
+      file_paths:
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ar.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_de.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_el.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_es.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_hi.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ro.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ru.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tha.jsonl"
+        - "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_vie.jsonl"
+      # 均等权重（可省略）
+      file_weights:
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ar.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_de.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_el.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_es.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_hi.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ro.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ru.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tha.jsonl": 0.1
+        "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_vie.jsonl": 0.1
+
+prompt:
+  strategy: "unified"
+  unified_config:
+    template_file: "prompts/default.txt"
+
+generation:
+  n_iterations: 16000
+  n_paragraphs_per_iteration: 2
+  n_seed_paragraphs: 1
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 2048
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/azj/ablation1_random_baseline_all"
+  success_file: "azj_success.jsonl"
+  failure_file: "azj_failure.jsonl"
+  success_sentences_file: "azj_success.sentences.jsonl"
+  gpt_eval_file: "azj_success.sentences.gpt_eval.jsonl"
+  gpt_eval_summary_file: "azj_success.sentences.gpt_eval.summary.json"
+  log_file: "azj_generation.log"
+  experiment_summary_file: "experiment_summary.json"
+
+eval:
+  method: "gpt"
+  sampling:
+    n_samples: 200
+    random_seed: 42
+  llm:
+    model: "gpt-5"
+    api_base: "https://api.chatanywhere.tech/v1"
+    api_key_env: ""
+    temperature: 0.0
+    max_tokens: 512

@@ -1,0 +1,89 @@
+# =========================
+# Python cache
+# =========================
+__pycache__/
+*.py[cod]
+*.so
+.ipynb_checkpoints/
+
+# =========================
+# Environment
+# =========================
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# =========================
+# IDE / system files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+log/
+wandb/
+tensorboard/
+lightning_logs/
+
+# =========================
+# Main experiment outputs
+# =========================
+output/
+
+# =========================
+# Comparison method generated outputs
+# =========================
+comparison_methods/knn_instruct_output/
+comparison_methods/self_instruct_output/
+
+# =========================
+# eval_train_model generated outputs
+# =========================
+eval_train_model/logs/
+eval_train_model/logs_serial_en2lo/
+eval_train_model/output/
+
+# =========================
+# Model weights / checkpoints / binary files
+# =========================
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+checkpoints/
+checkpoint/
+weights/
+pretrained/
+pretrained_models/
+saved_models/
+
+# =========================
+# Large compressed files
+# =========================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+*.gz
+
+# =========================
+# Temporary files
+# =========================
+tmp/
+temp/
+.cache/

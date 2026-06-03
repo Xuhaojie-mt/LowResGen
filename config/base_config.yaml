@@ -1,0 +1,96 @@
+# ============================================================================
+# TopXGen 消融实验配置文件
+# ============================================================================
+
+# 实验元信息
+experiment:
+  name: ""                          # 实验名称
+  description: ""                   # 实验描述
+  tags: []                          # 实验标签（用于分类）
+
+# 目标语言配置
+language:
+  name: ""
+  code: ""
+
+# 种子数据路径配置
+seed_data:
+  categories_file: "wikipedia-topics/data/categories.json"
+  sentences_file: ""
+  
+  # 段落池配置
+  paragraph_pool:
+    language_paths: {}
+    
+    # ===== 消融实验1：段落采样策略配置 =====
+    sampling_strategy: "layered"     # 策略: "random" 或 "layered"
+    
+    # random策略配置（原始多文件随机取种子）
+    random_config:
+      # 所有语言文件路径列表
+      file_paths: []
+      # 可选：各文件权重（不设置则均等）
+      file_weights: {}
+    
+    # layered策略配置（基于语言关系的分层采样）
+    layered_config:
+      layers:
+        core: []
+        support: []
+        supplement: []
+      
+      sampling_ratio:
+        core: 0.60
+        support: 0.30
+        supplement: 0.10
+      
+      layer_weights:
+        support_lang_weights: {}
+        supplement_lang_weights: {}
+
+# ===== 消融实验2：Prompt策略配置 =====
+prompt:
+  strategy: "unified"                # 策略: "unified" 或 "topic_specific"
+  
+  # unified策略：所有topic使用同一个prompt模板
+  unified_config:
+    template_file: "prompts/default.txt"
+    # 或直接内嵌模板（与template_file二选一）
+    template: null
+  
+  # topic_specific策略：不同topic使用不同prompt
+  topic_specific_config:
+    # topic到模板文件的映射
+    topic_template_mapping: {}
+    # 默认模板（未匹配topic时使用）
+    default_template_file: "prompts/default.txt"
+    # 或直接配置topic到模板的映射
+    topic_templates: {}
+
+# 生成参数
+generation:
+  n_iterations: 1200
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 2
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+# LLM配置
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 2048
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+# 输出配置
+output:
+  base_dir: "output"
+  success_file: "{lang_code}_success.jsonl"
+  failure_file: "{lang_code}_failure.jsonl"
+  log_file: "{lang_code}_generation.log"
+  # 实验结果汇总文件
+  experiment_summary_file: "experiment_summary.json"

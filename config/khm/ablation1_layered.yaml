@@ -1,0 +1,84 @@
+# 消融实验1 - 实验组：分层采样策略
+
+
+experiment:
+  name: "ablation1_layered_sampling"
+  description: "使用基于语言关系的分层采样策略"
+  tags: ["ablation", "paragraph_sampling", "experimental"]
+
+language:
+  name: "Khmer"
+  code: "khm"
+
+seed_data:
+  categories_file: "/home/xuhaojie/jupyterlab/TopxGenPro/topic_sets/topics_k640.json"
+  sentences_file: "/home/xuhaojie/jupyterlab/Dataset_1201/flores-200/flores200_dataset/dev/khm_Khmr.dev"
+  
+  paragraph_pool:
+    sampling_strategy: "layered"
+    
+    language_paths:
+      en: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl"
+      hi: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_hi.jsonl"
+      tha: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tha.jsonl"
+      vie: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_vie.jsonl"
+    
+    layered_config:
+      layers:
+        core: ["tha"]             # 泰语
+        support: ["en", "hi"]   # 英语，印地语
+        supplement: ["vie"]       # 越南语
+      
+      sampling_ratio:
+        core: 0.50                # 核心层：50%
+        support: 0.40             # 支撑层：40% (建议内部比例 英语0.25 : 印地语0.15)
+        supplement: 0.10          # 补充层：10%
+
+      layer_weights:
+        support_lang_weights:
+          en: 0.6
+          hi: 0.4
+
+prompt:
+  strategy: "unified"
+  unified_config:
+    template_file: "prompts/default.txt"
+
+generation:
+  n_iterations: 35000
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 1
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 4096
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/khm/ablation1_layered_all"
+  success_file: "khm_success.jsonl"
+  failure_file: "khm_failure.jsonl"
+  success_sentences_file: "khm_success.sentences.jsonl"
+  gpt_eval_file: "khm_success.sentences.gpt_eval.jsonl"
+  gpt_eval_summary_file: "khm_success.sentences.gpt_eval.summary.json"
+  log_file: "khm_generation.log"
+  experiment_summary_file: "experiment_summary.json"
+
+eval:
+  method: "gpt"
+  sampling:
+    n_samples: 200
+    random_seed: 42
+  llm:
+    model: "gpt-5"
+    api_base: "https://api.chatanywhere.tech/v1"
+    api_key_env: ""
+    temperature: 0.0
+    max_tokens: 512

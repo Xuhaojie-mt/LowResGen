@@ -1,0 +1,83 @@
+# 消融实验1 - 实验组：分层采样策略
+
+experiment:
+  name: "ablation1_layered_sampling"
+  description: "使用随机采样策略作为baseline"
+  tags: ["ablation", "paragraph_sampling", "baseline"]
+
+language:
+  name: "Azerbaijani"
+  code: "azj"
+
+seed_data:
+  categories_file: "/home/xuhaojie/jupyterlab/TopxGenPro/topic_sets/topics_k640.json"
+  sentences_file: "/home/xuhaojie/jupyterlab/Dataset_1201/flores-200/flores200_dataset/dev/azj_Latn.dev"
+  
+  paragraph_pool:
+    sampling_strategy: "layered"
+    
+    language_paths:
+      ar: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ar.jsonl"
+      en: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl"
+      ru: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_ru.jsonl"
+      tr: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tr.jsonl"
+
+    layered_config:
+      layers:
+        core: ["tr"]             # 土耳其语
+        support: ["en", "ru"]   # 英语，俄语
+        supplement: ["ar"]       # 阿拉伯语
+      
+      sampling_ratio:
+        core: 0.55                # 核心层：55%
+        support: 0.35             # 支撑层：35% (建议内部比例 英语0.20 : 俄语0.15)
+        supplement: 0.10          # 补充层：10%
+      
+      layer_weights:
+        support_lang_weights:
+          en: 0.6
+          ru: 0.4
+
+prompt:
+  strategy: "unified"
+  unified_config:
+    template_file: "prompts/default.txt"
+
+generation:
+  n_iterations: 16000
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 1
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 4096
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/azj/ablation1_layered_all"
+  success_file: "azj_success.jsonl"
+  failure_file: "azj_failure.jsonl"
+  success_sentences_file: "azj_success.sentences.jsonl"
+  gpt_eval_file: "azj_success.sentences.gpt_eval.jsonl"
+  gpt_eval_summary_file: "azj_success.sentences.gpt_eval.summary.json"
+  log_file: "azj_generation.log"
+  experiment_summary_file: "experiment_summary.json"
+
+eval:
+  method: "gpt"
+  sampling:
+    n_samples: 200
+    random_seed: 42
+  llm:
+    model: "gpt-5"
+    api_base: "https://api.chatanywhere.tech/v1"
+    api_key_env: ""
+    temperature: 0.0
+    max_tokens: 512

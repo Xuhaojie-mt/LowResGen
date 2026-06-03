@@ -1,0 +1,83 @@
+# 消融实验1 - 实验组：分层采样策略
+
+experiment:
+  name: "ablation1_layered_sampling"
+  description: "使用基于语言关系的分层采样策略"
+  tags: ["ablation", "paragraph_sampling", "experimental"]
+
+language:
+  name: "Lao"
+  code: "lao"
+
+seed_data:
+  categories_file: "/home/xuhaojie/jupyterlab/TopxGenPro/topic_sets/topics_k640.json"
+  sentences_file: "/home/xuhaojie/jupyterlab/Dataset_1201/flores-200/flores200_dataset/dev/lao_Laoo.dev"
+  
+  paragraph_pool:
+    sampling_strategy: "layered"
+    
+    language_paths:
+      tha: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_tha.jsonl"
+      vie: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_vie.jsonl"
+      en: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_en.jsonl"
+      mya: "/home/xuhaojie/jupyterlab/TopxGenPro/seed_corpus/seed_mya.jsonl"
+    
+    layered_config:
+      layers:
+        core: ["tha"]
+        support: ["en", "mya"]
+        supplement: ["vie"]
+      
+      sampling_ratio:
+        core: 0.60
+        support: 0.30
+        supplement: 0.10
+      
+      layer_weights:
+        support_lang_weights:
+          vie: 0.6
+          mya: 0.4
+
+prompt:
+  strategy: "unified"
+  unified_config:
+    template_file: "prompts/default.txt"
+
+generation:
+  n_iterations: 1200
+  n_paragraphs_per_iteration: 3
+  n_seed_paragraphs: 2
+  n_seed_sentences: 2
+  balance_strategy: "min_count"
+
+llm:
+  model_path: "/home/xuhaojie/jupyterlab/models/Qwen3-14B"
+  api_base: "http://localhost:8010/v1"
+  api_key: "EMPTY"
+  max_tokens: 2048
+  temperature: 1.0
+  top_p: 0.95
+  top_k: 20
+  presence_penalty: 1.0
+
+output:
+  base_dir: "output/topic_nums/ablation1_layered_k640"
+  success_file: "lao_success.jsonl"
+  failure_file: "lao_failure.jsonl"
+  success_sentences_file: "lao_success.sentences.jsonl"
+  gpt_eval_file: "lao_success.sentences.gpt_eval.jsonl"
+  gpt_eval_summary_file: "lao_success.sentences.gpt_eval.summary.json"
+  log_file: "lao_generation.log"
+  experiment_summary_file: "experiment_summary.json"
+
+eval:
+  method: "gpt"
+  sampling:
+    n_samples: 200
+    random_seed: 42
+  llm:
+    model: "gpt-4o"
+    api_base: "https://api.chatanywhere.tech/v1"
+    api_key_env: "sk-1X5PhJ9xpg0gTrhL4935BbA4F7954b75A906F204Ff839e84"
+    temperature: 0.0
+    max_tokens: 512
